@@ -4,41 +4,41 @@ This project analyzes state-wise EV registration data across India to uncover ad
 
 ## 📌 Features
 
-Data cleaning: handling missing values, formatting inconsistencies, and preprocessing state-wise entries
+- Data cleaning: handling missing values, formatting inconsistencies, and preprocessing state-wise entries
 
-Exploratory Data Analysis (EDA) with temporal and geographic visualizations
+- Exploratory Data Analysis (EDA) with temporal and geographic visualizations
 
-Trend comparison across all Indian states to identify adoption leaders and lagging regions
+- Trend comparison across all Indian states to identify adoption leaders and lagging regions
 
-Insight-driven recommendations for EV charging station placement and policy improvements
+- Insight-driven recommendations for EV charging station placement and policy improvements
 
-Analysis of demographic and regional factors influencing EV adoption
+- Analysis of demographic and regional factors influencing EV adoption
 
 ## 🛠️ Tech Stack
 
-Python
+- Python
 
-Pandas
+- Pandas
 
-NumPy
+- NumPy
 
-Matplotlib
+- Matplotlib
 
-Excel
+- Excel
 
 ## 📊 Analysis Workflow
 
-Import and preprocess EV registration dataset
+- Import and preprocess EV registration dataset
 
-Clean and standardize state-wise data
+- Clean and standardize state-wise data
 
-Perform EDA to identify temporal and geographic trends
+- Perform EDA to identify temporal and geographic trends
 
-Visualize adoption rates using charts and maps
+- Visualize adoption rates using charts and maps
 
-Identify high-adoption and low-adoption regions
+- Identify high-adoption and low-adoption regions
 
-Provide actionable recommendations for infrastructure development
+- Provide actionable recommendations for infrastructure development
 
 
 ## 🚀 Outcome
